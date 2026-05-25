@@ -8,10 +8,7 @@
 - Tạo database đầu tiên
 
 **Tài liệu học Buổi 1:**
-- [Slide bài giảng Buổi 1](link_slide_buoi1)
-- [Video hướng dẫn cài đặt SSMS](link_video_cai_dat)
-- [Bài tập thực hành Buổi 1](link_baitap_buoi1)
-
+- giới thiệu 
 ---
 
 ### Buổi 2: Cấu trúc và kiểu dữ liệu
@@ -62,12 +59,12 @@
 ---
 
 ### Kiểm tra
-- `BAIIIIIKTTTTRA.sql`
 - `BAL_TEST`
 
 ## 🛠 Công cụ sử dụng
 - SQL Server Management Studio (SSMS)
 - GitHub
+  
 
 ##  Ghi chú
 - Mỗi buổi đều có lý thuyết + bài tập
