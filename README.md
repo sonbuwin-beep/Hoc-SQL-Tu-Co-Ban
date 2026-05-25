@@ -1,36 +1,75 @@
 # LỘ TRÌNH HỌC SQL SERVER (CƠ BẢN - NÂNG CAO)
 
+## 🗂 Lộ trình từng buổi
+
+### Buổi 1: Làm quen hệ thống
+- Giới thiệu SQL Server, RDBMS
+- Cài đặt SSMS, kết nối server
+- Tạo database đầu tiên
+
+**Tài liệu học Buổi 1:**
+- [Slide bài giảng Buổi 1](link_slide_buoi1)
+- [Video hướng dẫn cài đặt SSMS](link_video_cai_dat)
+- [Bài tập thực hành Buổi 1](link_baitap_buoi1)
+
 ---
 
-### 📅 DANH SÁCH CÁC BUỔI HỌC
+### Buổi 2: Cấu trúc và kiểu dữ liệu
+- Kiểu dữ liệu: `INT`, `NVARCHAR`, `DATE`, `DATETIME`, `DECIMAL`
+- Câu lệnh: `CREATE TABLE`, `ALTER TABLE`, `DROP TABLE`
+- Ràng buộc: `PRIMARY KEY`, `FOREIGN KEY`, `NOT NULL`
 
-#### **Buổi 1: Làm quen hệ thống**
-* Giới thiệu về SQL Server và RDBMS.
-* Hướng dẫn cài đặt và sử dụng công cụ SSMS.
-* Cách kết nối Server và tạo Database đầu tiên.
+**Tài liệu học:**
+- Slide Buổi 2
+- Cheatsheet kiểu dữ liệu
 
-#### **Buổi 2: Cấu trúc và Kiểu dữ liệu**
-* **Tài liệu:** [Tài liệu học tập Buổi 2](https://docs.google.com/document/d/1U0_p3nk2dUfVnZCCDTfgy-wolDzW5hzIemTIVdz4cMU/edit?usp=sharing)
-* Tìm hiểu về các kiểu dữ liệu: `INT`, `NVARCHAR`, `DATE`,...
-* Các thao tác CREATE, ALTER, DROP bảng.
+---
 
-#### **Buổi 3: Truy vấn dữ liệu cơ bản**
-Làm quen với việc lấy dữ liệu từ bảng thông qua các từ khóa:
-* `SELECT`, `FROM`: Chọn cột và nguồn dữ liệu.
-* `WHERE`: Bộ lọc dữ liệu.
-* `BETWEEN`, `LIKE`: Truy vấn trong khoảng và tìm kiếm mẫu.
-* **Toán tử so sánh:** `=`, `>`, `<`, `>=`, `<=`, `<>`.
+### Buổi 3
+- Truy vấn cơ bản: `SELECT`, `WHERE`, `BETWEEN`, `LIKE`, `ORDER BY`
+- File thực hành: `THUCHANH_B3`
 
-#### **Buổi 4: Các câu lệnh truy vấn dữ liệu với SQL (Phần 1) **
-Nâng cấp kỹ năng xử lý dữ liệu cơ bản:
-* **Toán tử IN:** Lọc dữ liệu trong một danh sách tập hợp.
-* **WHERE nâng cao:** Kết hợp nhiều điều kiện logic (`AND`, `OR`, `NOT`).
-* **Thực hành:** * 01 File lý thuyết kèm bài tập rèn luyện cơ bản.
-    * 01 File bài tập tổng hợp cơ bản
+---
 
-#### **Buổi 5: Các câu lệnh truy vấn dữ liệu với SQL (Phần 2)  **
-* **ĐÃ CÓ FIDE LÍ THUYẾT**
-* **FIDE BÀI TẬP **
-### 🛠 CÔNG CỤ HỖ TRỢ
-* **Phần mềm:** SQL Server Management Studio (SSMS).
+### Buổi 4
+- `IN`, `AND`, `OR`, `NOT`
+- Lý thuyết: `lý thuyết_B4.sql`
+
+---
+
+### Buổi 5
+- `JOIN`, `GROUP BY`, `HAVING`
+- Bài tập: `BAITAPVENHA_BUỒI_5.sql`
+
+---
+
+### Buổi 6
+- Nâng cao truy vấn
+- Bài tập: `BUỒI_6.sql`
+
+---
+
+### Buổi 7
+- `CASE WHEN`, hàm gộp
+- Bài tập: `buổi_7/BAITAPVENHA_BUỒI_7.sql`
+
+---
+
+### Buổi 8
+- Tổng hợp kiến thức
+- Bài tập: `buổi_8/btvn_buoi8.sql`
+
+---
+
+### Kiểm tra
+- `BAIIIIIKTTTTRA.sql`
+- `BAL_TEST`
+
+## 🛠 Công cụ sử dụng
+- SQL Server Management Studio (SSMS)
+- GitHub
+
+##  Ghi chú
+- Mỗi buổi đều có lý thuyết + bài tập
+- 
 
